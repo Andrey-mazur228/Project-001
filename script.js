@@ -1,6 +1,6 @@
 const weapons = [
   // --- ПИСТОЛЕТЫ ---
-  { name: 'Glock-18', category: 'pistol', tagText: 'PISTOL', damage: '28 / 112', ammo: '20 / 120', mags: '6 магазинов', rpm: '400 RPM', image: 'https://static.wikia.nocookie.net/cswikia/images/0/06/CS2_Glock-18_Inventory.png/revision/latest?cb=20230928174842' },
+  { name: 'Glock-18', category: 'pistol', tagText: 'PISTOL', damage: '28 / 112', ammo: '20 / 120', mags: '6 магазинов', rpm: '400 RPM', image: 'img/glock-18.png' },
   { name: 'USP-S', category: 'pistol', tagText: 'PISTOL', damage: '35 / 140', ammo: '12 / 24', mags: '2 магазина', rpm: '352 RPM', image: 'https://static.wikia.nocookie.net/cswikia/images/b/bb/CS2_USP-S_Inventory.png/revision/latest/thumbnail/width/360/height/360?cb=20230928174826' },
   { name: 'P250', category: 'pistol', tagText: 'PISTOL', damage: '38 / 151', ammo: '13 / 26', mags: '2 магазина', rpm: '400 RPM', image: 'https://static.wikia.nocookie.net/cswikia/images/3/3b/CS2_P250_Inventory.png/revision/latest?cb=20230928174907' },
   { name: 'Desert Eagle', category: 'pistol', tagText: 'PISTOL', damage: '53 / 210', ammo: '7 / 35', mags: '5 магазинов', rpm: '267 RPM', image: 'https://static.wikia.nocookie.net/cswikia/images/1/1e/CS2_Desert_Eagle_Inventory.png/revision/latest?cb=20230928175016' },
