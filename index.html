@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CS2 Weapon Database</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">CS2 DB</div>
+    <nav class="nav">
+      <a href="#" class="active">Арсенал</a>
+      <a href="#">Карты</a>
+      <a href="#">Скины</a>
+    </nav>
+    <button class="sign-btn">Войти</button>
+  </header>
+
+  <!-- Main Container -->
+  <main class="container">
+    
+    <!-- Hero Block -->
+    <section class="hero">
+      <div class="hero-text">
+        <span class="subtitle">Counter-Strike 2 Database</span>
+        <h1>Weapon Arsenal</h1>
+      </div>
+
+      <!-- Поисковая строка -->
+      <div class="search-box">
+        <input 
+          type="text" 
+          id="searchInput" 
+          placeholder="Поиск оружия..." 
+          oninput="filterWeapons()"
+        >
+      </div>
+    </section>
+
+    <!-- 4 Columns Grid -->
+    <div class="columns-wrapper">
+      
+      <!-- Пистолеты -->
+      <div class="column">
+        <h2 class="column-title">Пистолеты</h2>
+        <div class="column-grid" id="pistolsColumn"></div>
+      </div>
+
+      <!-- Винтовки -->
+      <div class="column">
+        <h2 class="column-title">Винтовки</h2>
+        <div class="column-grid" id="riflesColumn"></div>
+      </div>
+
+      <!-- ПП -->
+      <div class="column">
+        <h2 class="column-title">Пистолеты-пулеметы</h2>
+        <div class="column-grid" id="smgsColumn"></div>
+      </div>
+
+      <!-- Тяжелое -->
+      <div class="column">
+        <h2 class="column-title">Тяжелое</h2>
+        <div class="column-grid" id="heavyColumn"></div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Modal Window -->
+  <div class="modal" id="weaponModal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">&times;</span>
+      <h2 id="modalTitle">Weapon Name</h2>
+      
+      <div class="modal-body-container">
+        <!-- Картинка слева -->
+        <div class="modal-img-box">
+          <img id="modalImg" src="" alt="Weapon">
+        </div>
+
+        <!-- Статистика справа -->
+        <div class="modal-body">
+          <div class="stat-box">
+            <span class="stat-label">Урон (Тело / Голова)</span>
+            <span class="stat-value" id="modalDamage">-</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Патроны</span>
+            <span class="stat-value" id="modalAmmo">-</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Магазины</span>
+            <span class="stat-value" id="modalMags">-</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Скорострельность</span>
+            <span class="stat-value" id="modalRpm">-</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
